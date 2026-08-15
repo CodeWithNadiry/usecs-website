@@ -5,89 +5,122 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact page</title>
+  <link rel="icon" href="usecs_logo.jpg">
   <link rel="stylesheet" href="contact.css">
+  <script src="https://kit.fontawesome.com/e90e754ae8.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
-  <header> <!-- parent element -->
+  <header>
+    <img src="usecs_logo.jpg" alt="Logo" width="70">
 
-    <img src="usecs_logo.jpg" alt="Logo" width="70"> <!-- child 1-->
-
-    <ul id="nav-links"> <!-- child 2 -->
+    <ul id="nav-links">
       <li><a href="index.html" class="link">Home</a></li>
       <li><a href="courses.html" class="link">Courses</a></li>
       <li><a href="contact.html" class="link">Contact</a></li>
     </ul>
-
   </header>
-
 
   <main>
     <section id="banner-text">
-      <h1>Contact Us
-      </h1>
+      <h1>Contact Us</h1>
     </section>
 
     <section id="contact">
-      <div id="contact-section">
-        <div id="contact-form">
+      <div id="contact-wrapper">
+
+        <form id="contact-form">
 
           <div class="field">
             <label for="username">Name*</label>
-            <input type="name" placeholder="enter your name" id="username">
+            <input type="text" placeholder="Enter your name" id="username">
           </div>
 
           <div class="field">
             <label for="email">Email*</label>
-            <input type="email" placeholder="enter your email">
+            <input type="email" placeholder="Enter your email" id="email">
           </div>
 
           <div class="field">
-            <label for="phone">PHone*</label>
-            <input type="number" placeholder="enter your phone">
+            <label for="phone">Phone*</label>
+            <input type="tel" placeholder="Enter your phone" id="phone">
           </div>
 
           <div class="field">
-            <label for="password">Password*</label>
-            <input type="password" placeholder="enter your password">
+            <label for="subject">Subject*</label>
+            <input type="text" placeholder="Enter subject" id="subject">
           </div>
 
-          <div class="field">
+          <div class="field full">
             <label for="message">Message*</label>
-            <textarea name="message" id="message" placeholder="enter your message"></textarea>
+            <textarea name="message" id="message" placeholder="Enter your message"></textarea>
+          </div>
+
+          <button type="submit" id="submit-btn">Submit</button>
+
+        </form>
+
+        <div class="campus-info">
+
+          <div class="campus-block">
+            <h2>Islamabad Campus</h2>
+            <p><i class="fa-solid fa-phone"></i> Phone: 051 - 22 47 000</p>
+            <p><i class="fa-solid fa-mobile"></i> Mobile: 0347 - 5999 179</p>
+            <p><i class="fa-solid fa-envelope"></i> Email: contact@usecs.edu.pk</p>
+          </div>
+
+          <div class="campus-block">
+            <h2>Peshawar Men Campus</h2>
+            <p><i class="fa-solid fa-phone"></i> Phone: 091 - 25 83 467</p>
+            <p><i class="fa-solid fa-mobile"></i> Mobile: 0333 - 944 11 04</p>
+            <p><i class="fa-solid fa-envelope"></i> Email: contact@usecs.edu.pk</p>
+          </div>
+
+          <div class="campus-block">
+            <h2>Peshawar Women Campus</h2>
+            <p><i class="fa-solid fa-phone"></i> Phone: 091 - 20 41 057</p>
+            <p><i class="fa-solid fa-mobile"></i> Mobile: 0323 - 873 08 46</p>
+            <p><i class="fa-solid fa-envelope"></i> Email: contact@usecs.edu.pk</p>
           </div>
 
         </div>
-        <button
-          style="background-color: #003558; padding: 6px 12px; border-radius: 10px; color: white; border: none; outline: none; margin-top: 20px;">Submit</button>
 
-
-
-        <div id="contact-text">
-
-        </div>
       </div>
     </section>
-
-
-
-
-
   </main>
 
+  <footer>
+    <div id="footer-parts">
+
+      <div class="footer-part">
+        <h1 id="footer-logo">USECS</h1>
+      </div>
+
+      <div class="footer-part">
+        <h2>Peshawar Women Campus</h2>
+        <p><i class="fa-solid fa-phone"></i> <span>Phone: 091 - 20 41 057</span></p>
+        <p><i class="fa-solid fa-mobile"></i> <span>Mobile: 0323 - 873 08 46</span></p>
+        <p><i class="fa-solid fa-envelope"></i> <span>Email: contact@usecs.edu.pk</span></p>
+      </div>
+
+      <div class="footer-part">
+        <h2>Peshawar Men Campus</h2>
+        <p><i class="fa-solid fa-phone"></i> <span>Phone: 091 - 25 83 467</span></p>
+        <p><i class="fa-solid fa-mobile"></i> <span>Mobile: 0333 - 944 11 04</span></p>
+        <p><i class="fa-solid fa-envelope"></i> <span>Email: contact@usecs.edu.pk</span></p>
+      </div>
+
+      <div class="footer-part">
+        <h2>Islamabad Campus</h2>
+        <p><i class="fa-solid fa-phone"></i> <span>Phone: 051 - 22 47 000</span></p>
+        <p><i class="fa-solid fa-mobile"></i> <span>Mobile: 0347 - 5999 179</span></p>
+        <p><i class="fa-solid fa-envelope"></i> <span>Email: contact@usecs.edu.pk</span></p>
+        <p id="footer-copy">&copy; 2026 USECS. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
 
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
-
-
-<!-- input -->
