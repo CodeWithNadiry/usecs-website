@@ -1,0 +1,262 @@
+* {
+    margin:0;
+    padding:0;
+    font-family:sans-serif;
+}
+
+/* Header */
+
+header{
+
+    height:80px;
+
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 200px;
+}
+
+#nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+
+.link { 
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
+}
+
+
+.link:hover {
+    border-bottom: 2px solid #214154;
+    color: #214154;
+}   
+
+/* Banner */
+
+#banner {
+  background-color: #214154;
+  height: 600px;
+  padding: 0 200px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+#banner-text {
+  width: 550px;
+}
+
+#banner-title {
+  font-size: 50px;
+}
+
+#banner-description {
+  font-size: 22px;
+  line-height: 30px;
+}
+
+
+#campuses {
+    padding: 60px 200px; 
+}
+
+#campuses h1 {
+    text-align: center;
+    color: #1d4559;
+    font-size: 45px;
+}
+
+
+#campuses-cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 250px;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 5px 7px 20px 3px gray;
+    /* box-shadow: horizontal vertical blur spread color; */
+    transition: all 0.3s ease-in;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.card h3 {
+    text-align: center;
+    color: #1d4559;
+    font-size: 20px;
+}
+
+.card button {
+    background-color: #1d4559;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 20px;
+    color: white;
+    /* cursor: pointer; */
+}
+
+
+#who-we-are {
+    display: flex;
+    padding: 60px 200px;
+    gap: 50px;
+}
+
+
+#who-text {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    animation-name: move-text;
+    animation-duration: 10s;
+    animation-delay: 6s;
+    /* animation: move-text 2s 1s 2 reverse; */
+}
+
+
+@keyframes move-text { /* at rule */
+    from {
+        transform: translateY(-300px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+/* ======================================================shinning section */
+
+#shinning {
+    padding: 60px 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+
+#shinning-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.shinning-card {
+    width: 330px;
+    padding: 20px;
+    border: 2px solid #7a7a7a2e;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.shinning-card img {
+     border-radius: 15px;
+    height: 162.61px;
+     width: 108.56px;
+}
+
+.shinning-card h3 {
+    font-size: 23px;
+    color: #1D4559;
+}
+
+.shinning-card p {
+    color: #7A7A7A;
+    line-height: 25px;
+    text-align: center;
+}
+
+
+
+/* ========================================== footer ========================================= */
+
+footer {
+    background: #001C38;
+    padding: 60px 200px;
+    color: white;
+}
+
+#footer-parts {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.footer-part {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-part p {
+    font-size: 16px;
+}
+
+
+.footer-part p span {
+    color: #BDC3CA;
+    margin-left: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* @keyframes move-text {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(100px);
+    }
+} */
+/* object fit, object position, overflow: hidden, box-shadow, transform, transition */
+/* cursor: pointer *
+
+
+button {
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: blue;
+}
